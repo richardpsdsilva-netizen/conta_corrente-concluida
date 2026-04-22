@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SENAI BANK v2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>SENAI BANK</h2>
+
+    <div class="cadastro">
+        <input type="text" id="nome" placeholder="Nome Completo">
+        <input type="text" id="cpf" placeholder="CPF"> 
+        <input type="number" id="agencia" placeholder="Agência"> 
+        <input type="number" id="conta" placeholder="Conta"> 
+    </div>
+
+    <hr style="margin: 20px 0; border: 0.5px solid #0f3460;">
+
+    <input type="number" id="valor" placeholder="R$ Valor da operação"> 
+    
+    <div class="botoes-acao">
+        <button class="btn-deposito" onclick="processar('deposito')">DEPOSITAR</button>
+        <button class="btn-saque" onclick="processar('saque')">SACAR</button>
+    </div>
+
+    <div id="info-cliente">Aguardando primeira operação...</div>
+
+    <div id="extrato">
+        </div>
+
+    <button class="btn-clear" onclick="limparTudo()">REINICIAR SISTEMA</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
